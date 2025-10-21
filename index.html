@@ -6,32 +6,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <style>
     :root { --text:#111; --muted:#555; --bg:#fff; --card:#f7f7f9; --link:#0a66c2; }
-    html,body { margin:0; padding:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+    html,body { margin:0; padding:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; }
     .wrap { max-width: 860px; margin: 40px auto; padding: 0 20px 60px; }
     header { margin-bottom: 24px; }
     h1 { font-size: 28px; margin: 0 0 6px; }
     h2 { margin-top: 32px; font-size: 20px; }
     h3 { margin-top: 24px; font-size: 18px; }
-    .lang-switch { display:flex; gap:8px; margin: 12px 0 24px; }
-    .pill { display:inline-block; padding:6px 10px; border-radius:999px; background:var(--card); color:var(--muted); text-decoration:none; }
-    .pill.active { background:#e6f0fb; color:#0a66c2; font-weight:600; }
-    .card { background:var(--card); padding:16px; border-radius:12px; }
-    a { color:var(--link); }
-    small, .muted { color:var(--muted); }
-    footer { margin-top:40px; font-size:14px; color:var(--muted); }
-    hr { border:0; border-top:1px solid #e6e6ef; margin:28px 0; }
-    ul { margin-top:6px; }
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    a { color: var(--link); }
+    .muted { color: var(--muted); }
+    footer { margin-top: 40px; font-size: 14px; color: var(--muted); border-top:1px solid #eee; padding-top:20px;}
+    ul { margin-top: 6px; }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
       <h1>Privacy Policy — MP_GRAPHIC Pinterest Assistant</h1>
-      <div class="lang-switch">
-        <a class="pill active" href="#en">English</a>
-        <a class="pill" href="#ru">Русская версия</a>
-      </div>
       <p class="muted">Applies to the Telegram bot and internal script “MP_GRAPHIC Pinterest Assistant” (the “Service”).</p>
     </header>
 
@@ -39,8 +29,10 @@
     <section id="en">
       <h2>1. Who we are</h2>
       <p>
-        “MP_GRAPHIC” (“we”, “us”) operates a utility that helps authenticated Pinterest users publish their
-        own images and descriptions to their own boards via OAuth. This Policy explains what data we process and why.
+        “MP_GRAPHIC” (“we”, “us”) operates a utility that helps authenticated Pinterest users (only our corporate account) publish their own images and descriptions to their own boards via OAuth.
+        <br><br>
+        Website: <a href="https://strannik42762-create.github.io/mpgraphic-ai-site/" target="_blank">https://strannik42762-create.github.io/mpgraphic-ai-site/</a><br>
+        Contact email: <a href="mailto:graphicmp24@gmail.com">graphicmp24@gmail.com</a>
       </p>
 
       <h2>2. Data we collect</h2>
@@ -48,18 +40,18 @@
         <li><b>Pinterest OAuth data</b>: account ID, access/refresh tokens, token expiry, granted scopes.</li>
         <li><b>Content you provide</b>: images, titles, descriptions, alt text, board/section IDs, links.</li>
         <li><b>Technical logs</b> (minimal): timestamps, request/response codes, error messages for troubleshooting.</li>
-        <li><b>Telegram metadata</b> (if using the bot): your Telegram user ID and basic chat context required to reply.</li>
+        <li><b>Telegram metadata</b> (if using the bot): your Telegram user ID and chat context required to reply.</li>
       </ul>
 
       <h2>3. How we use data</h2>
       <ul>
-        <li>To perform the requested action (list boards, create/update Pins, schedule operations).</li>
+        <li>To perform the requested action (list boards, create/update Pins).</li>
         <li>To maintain security (rate limiting, abuse prevention) and improve reliability.</li>
         <li>To provide support upon your request.</li>
       </ul>
 
       <h2>4. Legal basis</h2>
-      <p>Our processing relies on your <b>consent</b> (OAuth authorization) and <b>legitimate interests</b> (operate and secure the Service), as applicable under GDPR/other laws.</p>
+      <p>Our processing relies on your <b>consent</b> (OAuth authorization) and <b>legitimate interests</b> (operate and secure the Service).</p>
 
       <h2>5. Sharing & third parties</h2>
       <ul>
@@ -70,123 +62,96 @@
 
       <h2>6. Storage & retention</h2>
       <ul>
-        <li>Tokens are stored securely (encrypted at rest where supported) and kept only while your connection is active.</li>
-        <li>Operational logs are minimal and retained no longer than necessary (typically up to 90 days) for debugging and abuse prevention.</li>
-        <li>You can revoke access anytime via Pinterest settings or by contacting us to delete stored tokens/logs.</li>
+        <li>Tokens are stored securely and kept only while your connection is active.</li>
+        <li>Logs are minimal and retained no longer than necessary (up to 90 days).</li>
+        <li>You can revoke access anytime via Pinterest settings or by contacting us.</li>
       </ul>
 
-      <h2>7. User controls & rights</h2>
+      <h2>7. User rights</h2>
       <ul>
-        <li><b>Revoke</b> OAuth access in Pinterest at any time.</li>
-        <li>Request <b>access/correction/deletion</b> of your data by contacting us (see “Contact”).</li>
-        <li>We respond within a reasonable time and comply with applicable law.</li>
+        <li>Revoke OAuth access in Pinterest.</li>
+        <li>Request access, correction or deletion of your data via <a href="mailto:graphicmp24@gmail.com">graphicmp24@gmail.com</a>.</li>
       </ul>
 
       <h2>8. Security</h2>
       <p>We use industry-standard measures to protect tokens and content. No method is 100% secure; please notify us immediately if you suspect misuse.</p>
 
-      <h2>9. Children’s privacy</h2>
-      <p>The Service is not intended for children under 13 (or the applicable age under local law).</p>
+      <h2>9. Children's privacy</h2>
+      <p>The Service is not intended for children under 13.</p>
 
-      <h2>10. International transfers</h2>
-      <p>Data may be processed on servers located outside your country. We apply appropriate safeguards consistent with applicable laws.</p>
+      <h2>10. Changes</h2>
+      <p>We may update this Policy and post the new version at the same URL.</p>
 
-      <h2>11. Cookies</h2>
-      <p>Our static policy page does not set cookies. Any cookies used by Pinterest/Telegram are governed by their policies.</p>
-
-      <h2>12. Changes to this Policy</h2>
-      <p>We may update this Policy. Material changes will be indicated by updating the “Effective date”.</p>
-
-      <h2>13. Contact</h2>
-      <p>
-        MP_GRAPHIC<br/>
-        Email: <a href="mailto:contact@example.com">contact@example.com</a><br/>
-        Telegram: <a href="https://t.me/MP_Graphic1" target="_blank" rel="noopener">t.me/MP_Graphic1</a>
-      </p>
-
-      <p><b>Effective date:</b> <span class="mono">2025-10-21</span></p>
+      <p><b>Effective date:</b> 2025-10-21</p>
     </section>
 
-    <hr/>
+    <hr>
 
     <!-- RUSSIAN -->
     <section id="ru">
       <h2>1. Кто мы</h2>
       <p>
-        “MP_GRAPHIC” (далее — «мы») предоставляет утилиту/бота, помогающего авторизованным пользователям Pinterest
-        публиковать собственные изображения и описания в собственные доски через OAuth. В этой Политике описано,
-        какие данные мы обрабатываем и с какой целью.
+        “MP_GRAPHIC” предоставляет утилиту, помогающую авторизованным пользователям Pinterest (только наш корпоративный аккаунт) публиковать собственные изображения и описания в свои доски через OAuth.
+        <br><br>
+        Веб-сайт: <a href="https://strannik42762-create.github.io/mpgraphic-ai-site/" target="_blank">https://strannik42762-create.github.io/mpgraphic-ai-site/</a><br>
+        Контактный e-mail: <a href="mailto:graphicmp24@gmail.com">graphicmp24@gmail.com</a>
       </p>
 
       <h2>2. Какие данные мы обрабатываем</h2>
       <ul>
-        <li><b>Данные Pinterest OAuth</b>: ID аккаунта, access/refresh токены, срок действия, выданные разрешения (scopes).</li>
-        <li><b>Контент пользователя</b>: изображения, заголовки, описания, alt-текст, ID досок/секций, ссылки.</li>
-        <li><b>Технические логи</b> (минимально): метки времени, коды ответов, сообщения об ошибках для отладки.</li>
-        <li><b>Метаданные Telegram</b> (если используется бот): ваш Telegram user ID и контекст переписки, необходимый для ответа.</li>
+        <li><b>Данные Pinterest OAuth</b>: ID аккаунта, токены, срок действия, разрешения.</li>
+        <li><b>Контент</b>: изображения, заголовки, описания, alt-текст, ID досок, ссылки.</li>
+        <li><b>Технические логи</b>: метки времени, коды ответов, сообщения об ошибках.</li>
+        <li><b>Метаданные Telegram</b>: ваш user ID и контекст переписки, необходимый для ответа.</li>
       </ul>
 
       <h2>3. Цели обработки</h2>
       <ul>
-        <li>Выполнение запрошенных действий (список досок, создание/обновление пинов, планирование операций).</li>
-        <li>Обеспечение безопасности и стабильности (ограничение частоты, предотвращение злоупотреблений).</li>
-        <li>Поддержка по вашему запросу.</li>
+        <li>Выполнение запрошенных действий (список досок, создание/обновление пинов).</li>
+        <li>Обеспечение безопасности и стабильности.</li>
+        <li>Поддержка по запросу пользователя.</li>
       </ul>
 
       <h2>4. Правовые основания</h2>
-      <p>Основаниями являются ваше <b>согласие</b> (авторизация OAuth) и <b>законные интересы</b> (работа и защита сервиса) в соответствии с применимым правом.</p>
+      <p>Основания: ваше <b>согласие</b> (OAuth) и <b>законные интересы</b> (работа и защита сервиса).</p>
 
       <h2>5. Передача и третьи лица</h2>
       <ul>
-        <li><b>Pinterest</b> — поставщик API. Мы действуем от вашего имени в пределах выданных разрешений.</li>
-        <li><b>Telegram</b> — интерфейс бота. Обработка данных в Telegram регулируется их политиками.</li>
+        <li><b>Pinterest</b> — поставщик API.</li>
+        <li><b>Telegram</b> — интерфейс бота.</li>
         <li>Мы <b>не продаём</b> данные и не передаём их рекламодателям.</li>
       </ul>
 
       <h2>6. Хранение и сроки</h2>
       <ul>
-        <li>Токены хранятся безопасно (шифрование при наличии поддержки) и только пока соединение активно.</li>
-        <li>Операционные логи минимальны и хранятся не дольше необходимого (обычно до 90 дней) для отладки и защиты.</li>
-        <li>Вы можете отозвать доступ в Pinterest в любой момент или запросить удаление токенов/логов, связавшись с нами.</li>
+        <li>Токены хранятся безопасно и только пока соединение активно.</li>
+        <li>Логи минимальны и удаляются не позднее 90 дней.</li>
+        <li>Вы можете отозвать доступ в Pinterest или написать на <a href="mailto:graphicmp24@gmail.com">graphicmp24@gmail.com</a>.</li>
       </ul>
 
       <h2>7. Ваши права</h2>
       <ul>
-        <li><b>Отозвать</b> OAuth-доступ в настройках Pinterest в любое время.</li>
-        <li>Запросить <b>доступ/исправление/удаление</b> данных, связавшись с нами (см. «Контакты»).</li>
-        <li>Мы отвечаем в разумные сроки и в рамках применимого законодательства.</li>
+        <li>Отозвать OAuth-доступ в Pinterest.</li>
+        <li>Запросить доступ, исправление или удаление данных.</li>
       </ul>
 
       <h2>8. Безопасность</h2>
-      <p>Мы применяем общепринятые меры защиты токенов и контента. Абсолютной безопасности не существует; сообщите нам, если подозреваете неправомерное использование.</p>
+      <p>Мы применяем стандартные меры защиты токенов и контента. Абсолютной безопасности не существует; сообщите нам о подозрениях.</p>
 
       <h2>9. Дети</h2>
-      <p>Сервис не предназначен для лиц младше 13 лет (или иного возраста согласно местному праву).</p>
+      <p>Сервис не предназначен для лиц младше 13 лет.</p>
 
-      <h2>10. Трансграничная передача</h2>
-      <p>Обработка может производиться на серверах за пределами вашей страны. Мы используем надлежащие меры защиты в соответствии с правом.</p>
+      <h2>10. Изменения политики</h2>
+      <p>Мы можем обновлять Политику и размещать новую версию по тому же адресу.</p>
 
-      <h2>11. Cookies</h2>
-      <p>Данная статичная страница cookies не устанавливает. Cookies Pinterest/Telegram регулируются их политиками.</p>
-
-      <h2>12. Изменения Политики</h2>
-      <p>Мы можем обновлять Политику. Существенные изменения отражаются в дате «Вступает в силу».</p>
-
-      <h2>13. Контакты</h2>
-      <p>
-        MP_GRAPHIC<br/>
-        Email: <a href="mailto:contact@example.com">contact@example.com</a><br/>
-        Telegram: <a href="https://t.me/MP_Graphic1" target="_blank" rel="noopener">t.me/MP_Graphic1</a>
-      </p>
-
-      <p><b>Вступает в силу:</b> <span class="mono">21.10.2025</span></p>
+      <p><b>Вступает в силу:</b> 21.10.2025</p>
     </section>
 
     <footer>
-      <hr/>
-      <p>© <span id="year"></span> MP_GRAPHIC. This page is provided for compliance with Pinterest Developer requirements.</p>
+      <p>© <span id="year"></span> MP_GRAPHIC · <a href="https://strannik42762-create.github.io/mpgraphic-ai-site/" target="_blank">Company website</a> · Contact: <a href="mailto:graphicmp24@gmail.com">graphicmp24@gmail.com</a></p>
     </footer>
   </div>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script>document.getElementById("year").textContent=new Date().getFullYear()</script>
 </body>
 </html>
+
